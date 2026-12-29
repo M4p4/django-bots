@@ -442,7 +442,7 @@ wheels = [
 
 [[package]]
 name = "django-bots"
-version = "1.2.5"
+version = "1.2.6"
 source = { editable = "." }
 default-groups = ["django52", "test"]
 dependencies = [
