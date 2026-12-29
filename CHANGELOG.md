@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.2.6 (2026-12-29)
+
+- Updated the AI bot list to ai.robots.txt v2.4: 3 added, 0 removed.
+
 ## 1.2.5 (2026-12-08)
 
 - Updated the AI bot list to ai.robots.txt v2.3: 4 added, 0 removed.
